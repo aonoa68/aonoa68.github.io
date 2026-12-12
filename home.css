@@ -46,3 +46,27 @@ html[lang="ja"] .hero-sub { max-width: 32em; line-break: strict; }
   .header-section .hero-name { font-size: 22px; }
   .hero-sub { max-width: none; }
 }
+
+
+/* 研究の公開先と、発信の場を分けて並べる（2026-12-13） */
+/* 元の .links は grid-column:1/-1 で全幅に広がっていた。
+   包む div にも同じ指定が要る（無いと左の列に押し込まれて折り返す）。*/
+.link-groups { grid-column: 1/-1; display: flex; gap: 56px; flex-wrap: wrap;
+               align-items: flex-start; border-top: 1px solid var(--line);
+               padding-top: 25px; }
+.link-group .links { border-top: 0; padding-top: 0; }
+.link-group { min-width: 0; }
+.link-group-label {
+    display: block;
+    font-size: 0.72em;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #8a94a0;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #e3e7ec;
+}
+.link-group .links { justify-content: flex-start; }
+.social-link.is-outreach { color: #5b6572; }
+@media (max-width: 640px) { .link-groups { gap: 26px; } }
+.contact-row { grid-column: 1/-1; margin-top: 4px; border-top: 0; padding-top: 0; }
