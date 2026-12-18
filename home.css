@@ -16,6 +16,19 @@
   text-wrap: balance;
 }
 .hero-intro { min-width: 0; }
+.hero-title .museum-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  margin-top: 16px;
+  padding: 8px 16px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 14px;
+  font-weight: 500;
+}
+.museum-button:hover { background: var(--accent); }
 .hero-sub { max-width: 44ch; text-wrap: pretty; }
 html[lang="ja"] .hero-sub { max-width: 32em; line-break: strict; }
 .hero-sub .keep-phrase { white-space: nowrap; }
