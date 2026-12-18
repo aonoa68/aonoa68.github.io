@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <meta name="description" content="博士論文・修士論文、学術論文、学会発表、R勉強会の原図から、小野原彩香と共同研究者の仕事をめぐるデジタル博物館。">
+  <title>インフォグラフィック博物館｜小野原彩香の研究図版</title>
+  <link rel="icon" type="image/svg+xml" href="assets/museum-mark.svg">
+  <link rel="stylesheet" href="museum.css">
+  <script src="collection.js" defer></script>
+  <script src="museum.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="sigil" viewBox="0 0 44 44">
+      <path d="M3.5 2.5h37v39h-37z" fill="none" stroke="currentColor" stroke-width="1.55"/>
+      <path d="M8.5 35.5h27M11 31V18m0 7h7V12m0 8h7V9m0 8h7v-6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="square"/>
+      <path d="M9.1 15.6h3.8v4H9.1zm7-5.6h3.8v4h-3.8zm7-3.2h3.8v4h-3.8zm7 2.2h3.8v4h-3.8z" fill="currentColor"/>
+    </symbol>
+    <symbol id="tiles" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.5 3.5h6v6h-6zm11 0h6v6h-6zm-11 11h6v6h-6zm11 0h6v6h-6z"/></g></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="close-x" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5M8 10.5h5m-2.5-2.5v5"/></g></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6.3C9.7 4.5 6.3 4 2.7 4.7v13.2c3.4-.7 6.9-.1 9.3 1.8m0-13.4c2.3-1.8 5.7-2.3 9.3-1.6v13.2c-3.4-.7-6.9-.1-9.3 1.8zm0 0v13.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  </svg>
+  <a class="skip" href="#collection">収蔵図版へ移動</a>
+  <header class="mast">
+    <div class="shell mast-inner">
+      <a class="brand" href="#top" aria-label="インフォグラフィック博物館 トップ"><svg aria-hidden="true"><use href="#sigil"/></svg><span>MUSEUM OF<br>INFOGRAPHICS</span></a>
+      <nav aria-label="館内案内"><a href="#collection">図版一覧</a><a href="#selection">選図</a><a href="#tour">年代順にめぐる</a><a href="#about">当館について</a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="museum-title">
+      <div class="shell hero-layout">
+        <div class="intro">
+          <p class="kicker">RESEARCH FIGURE ARCHIVE</p>
+          <h1 id="museum-title"><span>インフォ<span class="mobile-word">グラフィック</span></span><span>博物館</span></h1>
+          <p class="description">岐阜の方言の網目から、たたらの跡に広がる草地まで。<br class="wide-break">小野原彩香と共同研究者の仕事を、原図からたどる。</p>
+          <div class="hero-actions">
+            <a class="hero-action" href="#collection"><svg aria-hidden="true"><use href="#tiles"/></svg>収蔵図版を見る</a>
+            <a class="hero-tour" href="#tour">年代順にめぐる</a>
+          </div>
+        </div>
+        <div id="featured"></div>
+      </div>
+    </section>
+    <section class="collection shell" id="collection" aria-labelledby="collection-heading">
+      <div class="section-title"><div><p class="kicker">THE COLLECTION</p><h2 id="collection-heading">収蔵図版</h2></div><p class="total" id="total"></p></div>
+      <div class="gallery-tools">
+        <div id="filters" class="filters" role="group" aria-label="図の種類で絞り込む"></div>
+        <div class="source-filter">
+          <label for="source-filter">資料の種類</label>
+          <span class="source-select"><select id="source-filter"><option value="">すべての資料</option></select></span>
+        </div>
+        <button type="button" class="filter-reset" id="filter-reset" hidden>絞り込みを解除</button>
+      </div>
+      <p class="sr" id="filter-result" role="status" aria-live="polite"></p>
+      <div class="gallery" id="gallery"></div>
+      <noscript>収蔵図版の表示には JavaScript を有効にしてください。</noscript>
+    </section>
+    <section class="selection shell" id="selection" aria-labelledby="selection-heading" hidden>
+      <header class="selection-intro">
+        <h2 id="selection-heading" tabindex="-1">かたちで選ぶ六枚</h2>
+        <p>色のついた枝をたどり、点と点の間の余白を眺め、繰り返し現れる地図のかたちを見比べる。</p>
+      </header>
+      <div class="gallery" id="selection-gallery"></div>
+      <a class="tour-exit" id="selection-exit" href="#collection">収蔵図版の一覧へ</a>
+    </section>
+    <section class="tour shell" id="tour" aria-labelledby="tour-heading" hidden>
+      <div class="tour-intro">
+        <div>
+          <h2 id="tour-heading" tabindex="-1">年代順の展示ルート</h2>
+          <p>研究資料を年代順にたどります。同じ資料の図は図番号順に並び、気になる研究からも入れます。</p>
+        </div>
+        <a class="tour-start" id="tour-start" href="#tour/gifu-network">最初の図から歩く</a>
+      </div>
+      <ol class="tour-stops" id="tour-stops" aria-label="年代順の研究資料"></ol>
+      <a class="tour-exit" href="#collection">収蔵図版の一覧へ</a>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><span class="footer-name">インフォグラフィック博物館</span><a href="/">小野原彩香の研究サイトへ</a><a href="#about">当館について</a></div></footer>
+
+  <dialog id="figure-dialog" aria-labelledby="figure-heading">
+    <div class="dialog-bar"><span class="dialog-kicker">COLLECTION RECORD</span><button type="button" class="close-button" id="figure-close" autofocus><svg aria-hidden="true"><use href="#close-x"/></svg>閉じる</button></div>
+    <div id="record"></div>
+  </dialog>
+  <dialog id="zoom-dialog" aria-labelledby="zoom-title">
+    <div class="dialog-bar"><span id="zoom-title"></span><button type="button" class="close-button" id="zoom-close" autofocus><svg aria-hidden="true"><use href="#close-x"/></svg>閉じる</button></div>
+    <div class="zoom-controls" role="group" aria-label="表示倍率"><button type="button" id="zoom-out" aria-label="縮小">−</button><output id="zoom-level" aria-live="polite">100%</output><button type="button" id="zoom-in" aria-label="拡大">＋</button><button type="button" id="zoom-fit">全体表示</button></div>
+    <div class="zoom-stage" id="zoom-stage" tabindex="0" aria-label="拡大した図版の表示領域"><div class="zoom-sheet"><img id="zoom-image" alt=""></div></div>
+  </dialog>
+  <dialog class="about" id="about-dialog" aria-labelledby="about-heading">
+    <div class="dialog-bar"><span class="dialog-kicker">ABOUT THE MUSEUM</span><button type="button" class="close-button" id="about-close" autofocus><svg aria-hidden="true"><use href="#close-x"/></svg>閉じる</button></div>
+    <div class="about-content"><svg class="about-sigil" aria-hidden="true"><use href="#sigil"/></svg><h2 id="about-heading">当館について</h2><p>インフォグラフィック博物館は、小野原彩香の博士論文・修士論文や、共同研究を含む学術論文・学会発表、地域の調査報告、研究用の作図やR勉強会の資料から、図版を一点ずつ鑑賞できるデジタルコレクションです。</p><p>枝の分かれ方、色の重なり、点の並び。気になる形から図版を開くと、その読み方と研究の出典をたどれます。原資料の図に展示用の日本語タイトルと解説を添えました。資料の種類、図の所在、利用条件はそれぞれの展示で確認できます。</p><a class="source-link" href="https://aonoa68.github.io/" target="_blank" rel="noopener">小野原彩香の研究サイト</a></div>
+  </dialog>
+</body>
+</html>

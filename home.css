@@ -70,3 +70,7 @@ html[lang="ja"] .hero-sub { max-width: 32em; line-break: strict; }
 .social-link.is-outreach { color: #5b6572; }
 @media (max-width: 640px) { .link-groups { gap: 26px; } }
 .contact-row { grid-column: 1/-1; margin-top: 4px; border-top: 0; padding-top: 0; }
+
+.research-tree-card + .museum-entry { margin-top: 24px; }
+.museum-entry .research-tree-thumbnail { background: #e8e3d8; padding: 14px; justify-content: center; }
+.museum-entry .research-tree-thumbnail img { display: block; width: 100%; max-height: 180px; object-fit: contain; }
