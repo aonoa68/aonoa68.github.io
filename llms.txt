@@ -28,3 +28,5 @@
 - [researchmap](https://researchmap.jp/aonohr)
 - [GitHub](https://github.com/aonoa68): code and data for published papers
 - [Hugging Face](https://huggingface.co/ayaka68)
+- [LinkedIn](https://www.linkedin.com/in/ayaka-onohara-5296505a/)
+- [Speaker Deck](https://speakerdeck.com/aonoa68)
