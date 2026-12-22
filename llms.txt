@@ -1,0 +1,30 @@
+# Ayaka Onohara (小野原彩香)
+
+> Personal research site of Ayaka Onohara, Associate Professor at the School of International Studies, Hokusei Gakuen University (Sapporo, Japan). Research on cultural evolution and language evolution: how cultural traits such as dialects, pitch accent and emotions attached to places are generated, interact and change in structured space.
+
+- Name: Ayaka Onohara / 小野原彩香 (also written Onohara Ayaka)
+- Position: Associate Professor, School of International Studies, Hokusei Gakuen University (April 2026–present)
+- Degree: Ph.D. (Culture and Information Science), Doshisha University, March 2014
+- Research areas: linguistics, language evolution, cultural evolution, speech and pitch accent, GIS, quantitative and statistical modeling
+- Methods: Bayesian phylogenetic analysis, spatial analysis, text embeddings, generative models
+- ORCID: https://orcid.org/0009-0004-3082-3267
+
+## Pages
+
+- [Home (English)](https://aonoa68.github.io/en/): profile, news, career
+- [Publications (English)](https://aonoa68.github.io/en/publications/): papers, proceedings, books and talks with DOIs
+- [CV (English)](https://aonoa68.github.io/en/cv/): appointments, grants, teaching
+- [Projects (English)](https://aonoa68.github.io/en/projects/)
+- [Works (English)](https://aonoa68.github.io/en/works/)
+- [Teaching (English)](https://aonoa68.github.io/en/teaching/)
+- [ホーム（日本語）](https://aonoa68.github.io/)
+- [業績（日本語）](https://aonoa68.github.io/publications/)
+- [CV（日本語）](https://aonoa68.github.io/cv/)
+
+## Profiles elsewhere
+
+- [ORCID](https://orcid.org/0009-0004-3082-3267)
+- [Google Scholar](https://scholar.google.com/citations?user=ZlwLZWYAAAAJ)
+- [researchmap](https://researchmap.jp/aonohr)
+- [GitHub](https://github.com/aonoa68): code and data for published papers
+- [Hugging Face](https://huggingface.co/ayaka68)
