@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aonoa68.github.io/en/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://aonoa68.github.io/en/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://aonoa68.github.io/en/projects/</loc><lastmod>2026-09-14</lastmod></url>
   <url><loc>https://aonoa68.github.io/en/publications/</loc><lastmod>2026-09-14</lastmod></url>
   <url><loc>https://aonoa68.github.io/en/teaching/guide/bayes/</loc><lastmod>2026-09-13</lastmod></url>
@@ -14,7 +14,7 @@
   <url><loc>https://aonoa68.github.io/en/teaching/guide/visualize/</loc><lastmod>2026-09-13</lastmod></url>
   <url><loc>https://aonoa68.github.io/en/teaching/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://aonoa68.github.io/en/teaching/map/</loc><lastmod>2026-09-13</lastmod></url>
-  <url><loc>https://aonoa68.github.io/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://aonoa68.github.io/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://aonoa68.github.io/projects/</loc><lastmod>2026-09-14</lastmod></url>
   <url><loc>https://aonoa68.github.io/publications/</loc><lastmod>2026-09-14</lastmod></url>
   <url><loc>https://aonoa68.github.io/teaching/guide/bayes/</loc><lastmod>2026-09-13</lastmod></url>
@@ -31,7 +31,7 @@
   <url><loc>https://aonoa68.github.io/cv/</loc><lastmod>2026-09-14</lastmod></url>
   <url><loc>https://aonoa68.github.io/en/cv/</loc><lastmod>2026-09-14</lastmod></url>
   <url><loc>https://aonoa68.github.io/infographic-museum/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://aonoa68.github.io/gosen-no-ike/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://aonoa68.github.io/gosen-no-ike/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://aonoa68.github.io/research_tree/</loc><lastmod>2026-09-14</lastmod></url>
   <url><loc>https://aonoa68.github.io/teaching/methods/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://aonoa68.github.io/worlds/</loc><lastmod>2026-10-02</lastmod></url>
@@ -95,7 +95,7 @@
   </url>
   <url>
     <loc>https://aonoa68.github.io/en/works/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
